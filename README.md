@@ -6,7 +6,7 @@ If you want to see content for GTA Enhanced, you can go to this repo.
 [![Decrypt Tunables](https://github.com/m7-17/GTA-V-Tunables/actions/workflows/decrypt.yml/badge.svg?event=workflow_dispatch)](https://github.com/m7-17/GTA-V-Tunables/actions/workflows/decrypt.yml)
 [![master](https://img.shields.io/github/last-commit/m7-17/GTA-V-Tunables/master?color=269ED5&label=updated)](https://github.com/m7-17/GTA-V-Tunables/commits/master)
 
-### [Current Decrypted Tunables](https://m7-17/GTA-V-Tunables/)
+### [Current Decrypted Tunables](https://github.com/m7-17/GTA-V-Tunables/)
 - [PC](https://github.com/m7-17/GTA-V-Tunables/?platform=pcros)
 - [XBOX SX](https://github.com/m7-17/GTA-V-Tunables/?platform=xboxsx)
 - [PS5](https://github.com/m7-17/GTA-V-Tunables/?platform=ps5)
