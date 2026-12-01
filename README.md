@@ -3,15 +3,15 @@ If you want to see content for GTA Enhanced, you can go to this repo.
 (https://github.com/klarraiov/OL-Tunables)
 
 [![GitHub version](https://badge.fury.io/gh/hectorredx%2FGTAV-Tunables.svg?v=3)](https://badge.fury.io/gh/hectorredx%2FGTAV-Tunables)
-[![Decrypt Tunables](https://github.com/hectorredx/GTAV-Tunables/actions/workflows/decrypt.yml/badge.svg?event=workflow_dispatch)](https://github.com/hectorredx/GTAV-Tunables/actions/workflows/decrypt.yml)
-[![master](https://img.shields.io/github/last-commit/hectorredx/GTAV-Tunables/master?color=269ED5&label=updated)](https://github.com/hectorredx/GTAV-Tunables/commits/master)
+[![Decrypt Tunables](https://github.com/m7-17/GTA-V-Tunables/actions/workflows/decrypt.yml/badge.svg?event=workflow_dispatch)](https://github.com/m7-17/GTA-V-Tunables/actions/workflows/decrypt.yml)
+[![master](https://img.shields.io/github/last-commit/hectorredx/GTAV-Tunables/master?color=269ED5&label=updated)](https://github.com/m7-17/GTA-V-Tunables/commits/master)
 
-### [Current Decrypted Tunables](https://hectorredx.github.io/GTAV-Tunables/)
-- [PC](https://hectorredx.github.io/GTAV-Tunables/?platform=pcros)
-- [XBOX SX](https://hectorredx.github.io/GTAV-Tunables/?platform=xboxsx)
-- [PS5](https://hectorredx.github.io/GTAV-Tunables/?platform=ps5)
-- [XBOX ONE](https://hectorredx.github.io/GTAV-Tunables/?platform=xboxone)
-- [PS4](https://hectorredx.github.io/GTAV-Tunables/?platform=ps4)
+### [Current Decrypted Tunables](https://m7-17/GTA-V-Tunables/)
+- [PC](https://m7-17/GTA-V-Tunables/?platform=pcros)
+- [XBOX SX](https://m7-17/GTA-V-Tunables/?platform=xboxsx)
+- [PS5](https://m7-17/GTA-V-Tunables/?platform=ps5)
+- [XBOX ONE](https://m7-17/GTA-V-Tunables/?platform=xboxone)
+- [PS4](https://m7-17/GTA-V-Tunables/?platform=ps4)
 - [XBOX 360](tunables-xbox360.json)[^1]
 - [PS3](tunables-ps3.json)[^1]
 
